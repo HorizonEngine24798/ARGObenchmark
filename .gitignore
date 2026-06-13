@@ -1,0 +1,15 @@
+node_modules
+dist
+.vite
+.DS_Store
+*.local
+vite-dev.*.log
+*.tsbuildinfo
+.private_originals/
+tools/
+
+# Local/private source material that should not be published with the site repo.
+LANDING_PAGE_IMPLEMENTATION_PLAN.md
+rough idea.png
+thinking_trace*.txt
+trace_analysis/*.json
